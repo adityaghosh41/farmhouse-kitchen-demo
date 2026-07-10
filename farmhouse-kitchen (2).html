@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- skill:chrome -->
+<style>
+/* Credit line — bottom-right */
+.design-ui-credit {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  font: 11px/1 system-ui, sans-serif;
+  color: rgba(128,128,128,0.5);
+  pointer-events: none;
+  z-index: 2147483647;
+  transition: opacity 0.4s ease;
+  user-select: none;
+  letter-spacing: 0.02em;
+}
+
+/* Hide chrome on touch devices */
+@media (hover: none) {
+  .design-ui-credit { display: none; }
+}
+
+/* Print fixes */
+@media print {
+  * {
+    transition: none !important;
+    animation: none !important;
+    box-shadow: none !important;
+  }
+  body {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .design-ui-credit { display: none !important; }
+}
+
+</style>
+<script>
+(function () {
+    // Design-ui pages are single compositions, so the whole body is editable.
+    function markEditable() {
+        document.body.classList.add('artifact-editable');
+    }
+
+    // Credit badge with idle-fade. Hover devices only.
+    function initChromeUI() {
+        if (!matchMedia('(hover: hover)').matches) return;
+
+        var credit = document.createElement('div');
+        credit.className = 'design-ui-credit';
+        credit.setAttribute('aria-hidden', 'true');
+        credit.innerHTML = '\u{1F49C} by ClickUp Brain';
+        document.body.appendChild(credit);
+
+        var timer = null;
+        var fade = function (out) { credit.style.opacity = out ? '0' : ''; };
+        fade(true);
+        var show = function () {
+            fade(false);
+            clearTimeout(timer);
+            timer = setTimeout(function () { fade(true); }, 3000);
+        };
+        document.addEventListener('mousemove', show);
+        show();
+    }
+
+    function init() {
+        markEditable();
+        initChromeUI();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
+})();
+
+</script>
+<!-- /skill:chrome -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Farmhouse Kitchen Nagpur: experience authentic vegetarian dining in a peaceful open-air setting surrounded by nature.">
+<meta name="theme-color" content="#0B0B0B">
+<title>Farmhouse Kitchen | Premium Dining in Nagpur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Poppins',sans-serif;font-weight:300;background:#0B0B0B;color:#ede8dc;line-height:1.75;letter-spacing:.008em;overflow-x:hidden;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-optical-sizing:auto}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+input,textarea,select{font-family:inherit;font-size:inherit}
+p{text-wrap:pretty}
+
+:root{
+--bg:#0B0B0B;--bg2:#111111;--bg-card:#151515;
+--accent:#D4AF37;--accent-h:#e2c14f;--accent-dim:#b89a2e;
+--accent8:rgba(212,175,55,.08);--accent12:rgba(212,175,55,.12);--accent15:rgba(212,175,55,.15);--accent25:rgba(212,175,55,.25);--accent40:rgba(212,175,55,.4);--accent55:rgba(212,175,55,.55);
+--text:#ede8dc;--text2:#918a7a;--text3:#5f5a4f;--white:#faf8f2;
+--fd:'Playfair Display',Georgia,serif;--fb:'Poppins',system-ui,sans-serif;
+--e:cubic-bezier(.25,1,.5,1);--e2:cubic-bezier(.16,1,.3,1);--e3:cubic-bezier(.22,1,.36,1);
+}
+
+h1,h2,h3,h4,h5{font-family:var(--fd);font-weight:600;line-height:1.15;color:var(--white);text-wrap:balance}
+.ey{font-family:var(--fb);font-size:.72rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;display:inline-block}
+.st{font-size:clamp(2rem,5vw,3.5rem);margin-bottom:22px;letter-spacing:-.01em}
+.st em{font-style:italic;color:var(--accent)}
+.ss{max-width:56ch;color:var(--text2);font-size:.96rem;line-height:1.9}
+
+/* GENEROUS SECTION SPACING */
+.sec{padding:clamp(96px,14vw,184px) 24px}
+.sec--a{background:var(--bg2)}
+.mx{max-width:1200px;margin:0 auto}
+.sh{text-align:center;margin-bottom:84px;max-width:720px;margin-left:auto;margin-right:auto}
+.dv{display:flex;align-items:center;justify-content:center;gap:16px;margin:20px auto 0;max-width:200px}
+.dv::before,.dv::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--accent25))}
+.dv::after{background:linear-gradient(90deg,var(--accent25),transparent)}
+.dv span{color:var(--accent);font-size:8px;line-height:1}
+
+/* Keyboard focus */
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+
+/* LOADER */
+.loader{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;animation:loaderOut .7s var(--e) 1.8s forwards;pointer-events:none}
+.loader-logo{font-family:var(--fd);font-size:1.8rem;color:var(--white);letter-spacing:.04em;animation:fadeUp .8s var(--e2) .2s both}
+.loader-bar{width:120px;height:2px;background:var(--accent15);border-radius:2px;margin-top:24px;overflow:hidden;animation:fadeUp .6s var(--e2) .5s both}
+.loader-bar::after{content:'';display:block;width:40%;height:100%;background:var(--accent);border-radius:2px;animation:barSlide 1s var(--e) .6s infinite}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes barSlide{0%{transform:translateX(-100%)}100%{transform:translateX(350%)}}
+@keyframes loaderOut{to{opacity:0;visibility:hidden}}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:22px 36px;display:flex;align-items:center;justify-content:space-between;transition:background .5s,padding .4s,box-shadow .5s}
+.nav.scrolled{background:rgba(11,11,11,.96);padding:14px 36px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--accent12)}
+.nav-logo{font-family:var(--fd);font-size:1.3rem;font-weight:700;color:var(--white);letter-spacing:.02em;white-space:nowrap;transition:opacity .3s}
+.nav-logo:hover{opacity:.85}
+.nav-logo span{color:var(--accent)}
+.nav-links{display:flex;gap:36px;align-items:center}
+.nav-links a{font-size:.8rem;font-weight:400;letter-spacing:.05em;color:var(--text2);transition:color .3s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:1px;background:var(--accent);transition:width .45s var(--e2)}
+.nav-links a:hover{color:var(--accent)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{font-size:.76rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--bg)!important;background:var(--accent);padding:11px 26px;border-radius:4px;transition:background .3s,transform .3s var(--e2),box-shadow .4s}
+.nav-cta::after{display:none!important}
+.nav-cta:hover{background:var(--accent-h)!important;transform:translateY(-2px);box-shadow:0 8px 26px rgba(212,175,55,.34)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;width:24px;padding:8px;margin:-8px}
+.nav-toggle span{display:block;height:2px;background:var(--white);border-radius:2px;transition:transform .35s var(--e2),opacity .3s}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{position:fixed;inset:0;z-index:999;background:rgba(11,11,11,.98);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.mobile-nav.open{opacity:1;visibility:visible}
+.mobile-nav a{font-family:var(--fd);font-size:1.7rem;color:var(--white);transition:color .3s,transform .3s var(--e2);display:inline-block}
+.mobile-nav a:hover{color:var(--accent);transform:translateX(4px)}
+@media(max-width:900px){.nav-links{display:none}.nav-toggle{display:flex}}
+
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;will-change:transform;animation:heroZoom 26s ease-in-out infinite alternate}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.74) 0%,rgba(11,11,11,.44) 40%,rgba(11,11,11,.64) 70%,rgba(11,11,11,.97) 100%)}
+@keyframes heroZoom{0%{transform:scale(1)}100%{transform:scale(1.06)}}
+.hero-c{position:relative;z-index:2;padding:0 24px;max-width:840px;margin-top:-32px}
+.hero-c>*{opacity:0;transform:translateY(30px);animation:fadeUp 1s var(--e2) forwards}
+.hero-c>*:nth-child(1){animation-delay:.5s}
+.hero-c>*:nth-child(2){animation-delay:.72s}
+.hero-c>*:nth-child(3){animation-delay:.94s}
+.hero-c>*:nth-child(4){animation-delay:1.16s}
+.hero-c>*:nth-child(5){animation-delay:1.38s}
+.hero-badge{display:inline-block;font-size:.68rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent25);padding:9px 24px;border-radius:24px;margin-bottom:34px}
+.hero h1{font-size:clamp(2.7rem,7vw,5.2rem);font-weight:700;line-height:1.06;margin-bottom:26px;color:var(--white);letter-spacing:-.015em}
+.hero h1 em{font-style:italic;color:var(--accent);font-weight:500}
+.hero-sub{font-size:clamp(.95rem,1.8vw,1.1rem);color:var(--text2);max-width:50ch;margin:0 auto 48px;line-height:1.95;letter-spacing:.012em}
+.hero-btns{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:52px}
+
+/* PREMIUM BUTTONS */
+.btn-p{display:inline-flex;align-items:center;gap:10px;font-size:.84rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--bg);background:var(--accent);padding:16px 40px;border-radius:5px;transition:background .4s,transform .45s var(--e2),box-shadow .5s var(--e2);position:relative;overflow:hidden;isolation:isolate}
+.btn-p::before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.22) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--e);z-index:-1}
+.btn-p:hover{background:var(--accent-h);transform:translateY(-3px);box-shadow:0 0 0 1px var(--accent40),0 12px 44px rgba(212,175,55,.42),0 0 60px rgba(212,175,55,.28)}
+.btn-p:hover::before{transform:translateX(120%)}
+.btn-p:active{transform:translateY(-1px);box-shadow:0 4px 16px rgba(212,175,55,.3)}
+.btn-p svg{transition:transform .4s var(--e2)}
+.btn-p:hover svg{transform:scale(1.08)}
+.btn-s{display:inline-flex;align-items:center;gap:10px;font-size:.84rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent25);padding:16px 40px;border-radius:5px;transition:border-color .4s,background .4s,transform .45s var(--e2),box-shadow .5s}
+.btn-s:hover{border-color:var(--accent);background:var(--accent8);transform:translateY(-3px);box-shadow:0 10px 40px rgba(212,175,55,.14)}
+.btn-s:active{transform:translateY(-1px)}
+
+.hero-trust{display:flex;gap:30px;justify-content:center;flex-wrap:wrap}
+.trust-b{display:flex;align-items:center;gap:9px;font-size:.78rem;color:var(--text2);letter-spacing:.02em;transition:color .3s}
+.trust-b:hover{color:var(--text)}
+.trust-b svg{width:16px;height:16px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Scroll indicator */
+.scroll-ind{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;opacity:0;animation:fadeUp 1s var(--e2) 1.8s forwards}
+.scroll-ind span{font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text3)}
+.scroll-line{width:1px;height:34px;background:var(--accent25);position:relative;overflow:hidden;border-radius:1px}
+.scroll-line::after{content:'';position:absolute;top:-100%;left:0;width:100%;height:50%;background:var(--accent);animation:scrollLine 2s var(--e) infinite}
+@keyframes scrollLine{0%{top:-50%}100%{top:150%}}
+
+@media(max-width:768px){
+  .hero{min-height:82vh;min-height:82dvh}
+  .hero-c{margin-top:-12px}
+  .hero-badge{margin-bottom:26px}
+  .hero h1{margin-bottom:20px}
+  .hero-sub{margin-bottom:38px}
+  .hero-btns{flex-direction:column;align-items:center;margin-bottom:40px}
+  .btn-p,.btn-s{width:100%;max-width:300px;justify-content:center;padding:17px 32px}
+  .hero-trust{gap:16px 22px}
+  .scroll-ind{bottom:26px}
+}
+
+/* ===== ABOUT ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:center}
+.about-img{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/5}
+.about-img img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--e)}
+.about-img:hover img{transform:scale(1.06)}
+.about-img::before{content:'';position:absolute;inset:0;border:1px solid var(--accent12);border-radius:10px;z-index:1;pointer-events:none;transition:border-color .5s}
+.about-img:hover::before{border-color:var(--accent25)}
+.about-dec{position:absolute;bottom:-20px;right:-20px;width:140px;height:140px;border:1px solid var(--accent15);border-radius:10px;z-index:-1}
+.about-t h2{margin-bottom:26px}
+.about-t p{color:var(--text2);margin-bottom:24px;font-size:.95rem;max-width:54ch;line-height:1.9}
+.about-f{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.af{display:flex;align-items:flex-start;gap:14px;padding:22px;background:var(--bg-card);border-radius:8px;border:1px solid transparent;transition:border-color .45s,transform .55s var(--e2),box-shadow .5s}
+.af:hover{border-color:var(--accent15);transform:translateY(-4px);box-shadow:0 14px 40px rgba(0,0,0,.28)}
+.af svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;margin-top:3px;transition:transform .5s var(--e2)}
+.af:hover svg{transform:scale(1.12) rotate(-3deg)}
+.af h4{font-size:.87rem;font-weight:600;margin-bottom:4px}
+.af p{font-size:.78rem;color:var(--text3);margin:0;line-height:1.55}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:52px}.about-img{max-width:520px;margin:0 auto}.about-dec{display:none}}
+@media(max-width:500px){.about-f{grid-template-columns:1fr}}
+
+/* ===== WHY CHOOSE ===== */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.wc{padding:44px 32px;background:var(--bg-card);border:1px solid transparent;border-radius:10px;transition:transform .55s var(--e2),border-color .5s,box-shadow .55s;position:relative;overflow:hidden}
+.wc::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);transform:scaleX(0);transition:transform .7s var(--e2)}
+.wc:hover{transform:translateY(-8px);border-color:var(--accent15);box-shadow:0 22px 60px rgba(0,0,0,.36)}
+.wc:hover::before{transform:scaleX(1)}
+.wc-i{width:54px;height:54px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--accent25);margin-bottom:24px;transition:border-color .45s,background .45s,transform .5s var(--e2)}
+.wc:hover .wc-i{border-color:var(--accent40);background:var(--accent8);transform:scale(1.06)}
+.wc-i svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wc h3{font-size:1.08rem;margin-bottom:12px}
+.wc p{font-size:.83rem;color:var(--text2);line-height:1.78}
+@media(max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:550px){.why-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto}}
+
+/* ===== MENU ===== */
+.menu-tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:60px}
+.mt{font-size:.78rem;font-weight:400;letter-spacing:.05em;color:var(--text3);padding:10px 24px;border-radius:24px;border:1px solid transparent;transition:color .35s,border-color .35s,background .35s;white-space:nowrap}
+.mt:hover{color:var(--text)}
+.mt.active{color:var(--accent);border-color:var(--accent25);background:var(--accent8)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:30px}
+.mc{background:var(--bg-card);border-radius:12px;overflow:hidden;border:1px solid transparent;transition:transform .55s var(--e2),border-color .5s,box-shadow .55s;animation:cardIn .6s var(--e2) both}
+.mc:hover{transform:translateY(-8px);border-color:var(--accent40);box-shadow:0 20px 56px rgba(0,0,0,.4),0 0 0 1px var(--accent15)}
+.mc-img{height:200px;overflow:hidden;background:var(--bg2);position:relative}
+.mc-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(11,11,11,.35),transparent 55%);opacity:0;transition:opacity .5s}
+.mc:hover .mc-img::after{opacity:1}
+.mc-img img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--e)}
+.mc:hover .mc-img img{transform:scale(1.1)}
+.mc-b{padding:24px 26px}
+.mc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:9px}
+.mc-b h3{font-size:.98rem;font-weight:600;transition:color .35s}
+.mc:hover .mc-b h3{color:var(--accent-h)}
+.mc-pr{font-family:var(--fb);font-size:.86rem;font-weight:600;color:var(--accent);white-space:nowrap}
+.mc-b p{font-size:.79rem;color:var(--text3);line-height:1.68}
+.menu-cta{text-align:center;margin-top:56px}
+.menu-note{text-align:center;margin-top:22px;font-size:.72rem;color:var(--text3);font-style:italic}
+@keyframes cardIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== GALLERY ===== */
+.gal{columns:3;column-gap:20px}
+.gi{break-inside:avoid;margin-bottom:20px;border-radius:10px;overflow:hidden;cursor:pointer;position:relative;background:var(--bg-card)}
+.gi img{width:100%;display:block;transition:transform .9s var(--e),opacity .7s var(--e2),filter .7s var(--e2);opacity:0;filter:blur(12px)}
+.gi img.loaded{opacity:1;filter:blur(0)}
+.gi:hover img{transform:scale(1.08)}
+.gi::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(11,11,11,.68) 0%,transparent 62%);opacity:0;transition:opacity .45s}
+.gi:hover::after{opacity:1}
+.gi-l{position:absolute;bottom:16px;left:18px;z-index:2;font-size:.74rem;font-weight:500;color:var(--white);letter-spacing:.05em;opacity:0;transform:translateY(12px);transition:opacity .45s .05s,transform .45s .05s var(--e2)}
+.gi:hover .gi-l{opacity:1;transform:translateY(0)}
+@media(max-width:768px){.gal{columns:2;column-gap:14px}.gi{margin-bottom:14px}.gi-l{opacity:1;transform:none}}
+@media(max-width:480px){.gal{columns:1;max-width:440px;margin:0 auto}}
+
+/* ===== LIGHTBOX ===== */
+.lb{position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.96);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);touch-action:pan-y}
+.lb.active{opacity:1;visibility:visible}
+.lb-stage{position:relative;max-width:88vw;max-height:82vh;display:flex;align-items:center;justify-content:center}
+.lb img{max-width:88vw;max-height:82vh;object-fit:contain;border-radius:6px;transition:transform .55s var(--e2),opacity .45s;opacity:0;transform:scale(.94)}
+.lb.active img{opacity:1;transform:scale(1)}
+.lb img.swapping{opacity:0;transform:scale(.97)}
+.lb-cap{position:absolute;left:50%;bottom:-40px;transform:translateX(-50%);font-size:.76rem;letter-spacing:.06em;color:var(--text2);white-space:nowrap}
+.lb-x{position:absolute;top:26px;right:26px;color:var(--white);transition:color .3s,transform .4s var(--e2);padding:8px}
+.lb-x:hover{color:var(--accent);transform:rotate(90deg)}
+.lb-x svg,.lb-n svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lb-n{position:absolute;top:50%;transform:translateY(-50%);color:var(--white);padding:14px;transition:color .3s,transform .4s var(--e2)}
+.lb-n:hover{color:var(--accent)}
+.lb-p{left:14px}.lb-p:hover{transform:translateY(-50%) translateX(-4px)}
+.lb-nx{right:14px}.lb-nx:hover{transform:translateY(-50%) translateX(4px)}
+@media(max-width:768px){.lb-n{display:none}.lb-x{top:18px;right:18px}}
+
+/* ===== REVIEWS ===== */
+.rv-w{position:relative;overflow:hidden;max-width:860px;margin:0 auto}
+.rv-t{display:flex;transition:transform .8s var(--e3)}
+.rv-s{flex:0 0 100%;padding:0 36px;text-align:center}
+.rv-stars{display:flex;gap:5px;justify-content:center;margin-bottom:26px}
+.rv-stars svg{width:18px;height:18px;stroke:var(--accent);fill:var(--accent);stroke-width:1}
+.rv-stars svg.empty{fill:none;opacity:.2}
+.rv-q{font-family:var(--fd);font-size:4.2rem;color:var(--accent);line-height:.6;margin-bottom:6px;opacity:.32;height:.5em}
+.rv-txt{font-family:var(--fd);font-size:clamp(1.1rem,2.5vw,1.42rem);font-weight:400;font-style:italic;color:var(--text);line-height:1.9;max-width:54ch;margin:0 auto 32px;letter-spacing:.01em}
+.rv-a{display:flex;flex-direction:column;align-items:center;gap:11px}
+.rv-av{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--accent25);transition:border-color .4s}
+.rv-nm{font-weight:500;font-size:.92rem;color:var(--white)}
+.rv-rl{font-size:.73rem;color:var(--text3);letter-spacing:.04em}
+.rv-dots{display:flex;gap:10px;justify-content:center;margin-top:48px}
+.rv-dot{width:8px;height:8px;border-radius:50%;background:var(--text3);transition:background .3s,transform .45s var(--e2);cursor:pointer}
+.rv-dot.active{background:var(--accent);transform:scale(1.45)}
+.rv-note{text-align:center;margin-top:32px;font-size:.68rem;color:var(--text3);font-style:italic}
+
+/* ===== RESERVE ===== */
+.res-sec{position:relative;overflow:hidden}
+.res-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat}
+.res-bg::after{content:'';position:absolute;inset:0;background:rgba(11,11,11,.9)}
+.res-in{position:relative;z-index:2;max-width:640px;margin:0 auto;text-align:center}
+.res-form{margin-top:56px;background:rgba(21,21,21,.55);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--accent12);border-radius:14px;padding:48px 42px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+.fgi{text-align:left;opacity:0;transform:translateY(16px);transition:opacity .6s var(--e2),transform .6s var(--e2)}
+.res-form.reveal .fgi{opacity:1;transform:none}
+.res-form.reveal .fgi:nth-child(1){transition-delay:.05s}
+.res-form.reveal .fgi:nth-child(2){transition-delay:.12s}
+.res-form.reveal .fgi:nth-child(3){transition-delay:.19s}
+.res-form.reveal .fgi:nth-child(4){transition-delay:.26s}
+.res-form.reveal .fgi:nth-child(5){transition-delay:.33s}
+.res-form.reveal .fgi:nth-child(6){transition-delay:.40s}
+.res-form.reveal .fgi:nth-child(7){transition-delay:.47s}
+.fgi.full{grid-column:1/-1}
+.fgl{display:block;font-size:.7rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text2);margin-bottom:9px}
+.fin{width:100%;padding:15px 18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:8px;color:var(--white);font-size:.88rem;transition:border-color .4s,background .4s,box-shadow .4s;outline:none}
+.fin:hover{border-color:rgba(255,255,255,.16)}
+.fin:focus{border-color:var(--accent);background:rgba(255,255,255,.06);box-shadow:0 0 0 3px var(--accent12)}
+.fin::placeholder{color:var(--text3)}
+.fin.err{border-color:#c0392b;box-shadow:0 0 0 3px rgba(192,57,43,.15)}
+.field-msg{display:block;font-size:.68rem;color:#e07a6f;margin-top:6px;min-height:0;opacity:0;transition:opacity .3s}
+.field-msg.show{opacity:1}
+textarea.fin{resize:vertical;min-height:104px}
+select.fin{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23918a7a' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+select.fin option{background:var(--bg-card);color:var(--text)}
+.res-btn{width:100%;margin-top:12px;padding:18px;font-size:.86rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--bg);background:var(--accent);border-radius:8px;border:none;transition:background .4s,transform .45s var(--e2),box-shadow .5s;position:relative;overflow:hidden;isolation:isolate}
+.res-btn::before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.2) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--e);z-index:-1}
+.res-btn:hover{background:var(--accent-h);transform:translateY(-3px);box-shadow:0 12px 44px rgba(212,175,55,.4),0 0 50px rgba(212,175,55,.22)}
+.res-btn:hover::before{transform:translateX(120%)}
+.res-btn:active{transform:translateY(-1px)}
+.res-btn .btn-label{transition:opacity .3s}
+.res-btn.loading{pointer-events:none}
+.res-btn.loading .btn-label{opacity:0}
+.res-btn .spin{position:absolute;top:50%;left:50%;width:20px;height:20px;margin:-10px 0 0 -10px;border:2px solid rgba(11,11,11,.3);border-top-color:var(--bg);border-radius:50%;opacity:0;animation:spin .7s linear infinite}
+.res-btn.loading .spin{opacity:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.suc{display:none;padding:44px 24px;text-align:center}
+.suc.show{display:block;animation:fadeUp .6s var(--e2) both}
+.suc-chk{width:66px;height:66px;margin:0 auto 22px;border-radius:50%;border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;animation:checkPop .55s var(--e) .15s both;box-shadow:0 0 0 0 var(--accent40);animation:checkPop .55s var(--e) .15s both,checkGlow 1.6s var(--e) .6s}
+@keyframes checkPop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes checkGlow{0%{box-shadow:0 0 0 0 var(--accent40)}100%{box-shadow:0 0 0 20px rgba(212,175,55,0)}}
+.suc-chk svg{width:30px;height:30px;stroke:var(--accent);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.suc h3{font-family:var(--fd);font-size:1.5rem;margin-bottom:12px;color:var(--white)}
+.suc p{font-size:.92rem;color:var(--text2);line-height:1.75;max-width:40ch;margin:0 auto}
+@media(max-width:550px){.fg{grid-template-columns:1fr}.res-form{padding:34px 22px}}
+
+/* ===== LOCATION ===== */
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.map-w{border-radius:12px;overflow:hidden;height:460px;border:1px solid var(--accent12);transition:border-color .45s,box-shadow .5s}
+.map-w:hover{border-color:var(--accent25);box-shadow:0 16px 44px rgba(0,0,0,.32)}
+.map-w iframe{width:100%;height:100%;border:0;filter:grayscale(.4) brightness(.82) contrast(1.12) saturate(.85);transition:filter .6s var(--e2)}
+.map-w:hover iframe{filter:grayscale(0) brightness(.9) contrast(1.08) saturate(1)}
+.cb{margin-bottom:34px}
+.cb h3{font-family:var(--fd);font-size:1.1rem;font-weight:600;margin-bottom:16px;color:var(--white)}
+.ci{display:flex;align-items:flex-start;gap:14px;margin-bottom:14px;font-size:.89rem;color:var(--text2);transition:color .3s}
+.ci:hover{color:var(--text)}
+.ci svg{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;margin-top:2px}
+.hl{font-size:.87rem;color:var(--text2);line-height:2.15}
+.hl strong{color:var(--text);font-weight:500}
+.cbtns{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.cbtn{display:inline-flex;align-items:center;gap:9px;font-size:.79rem;font-weight:500;letter-spacing:.05em;padding:14px 30px;border-radius:8px;transition:transform .45s var(--e2),box-shadow .5s;position:relative;overflow:hidden;isolation:isolate}
+.cbtn::before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.16) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--e);z-index:-1}
+.cbtn:hover::before{transform:translateX(120%)}
+.cbtn--wa{background:#25D366;color:#fff}
+.cbtn--dir{background:var(--accent);color:var(--bg)}
+.cbtn:hover{transform:translateY(-3px);box-shadow:0 10px 32px rgba(0,0,0,.34)}
+.cbtn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.loc-grid{grid-template-columns:1fr;gap:40px}.map-w{height:340px}}
+
+/* ===== FOOTER ===== */
+.ft{background:var(--bg2);border-top:1px solid var(--accent12);padding:88px 24px 0}
+.ft-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:52px;max-width:1200px;margin:0 auto}
+.ft-brand p{font-size:.83rem;color:var(--text2);margin-top:16px;max-width:34ch;line-height:1.8}
+.ft h4{font-family:var(--fd);font-size:.98rem;font-weight:600;margin-bottom:20px;color:var(--white)}
+.ft-links a{display:inline-block;font-size:.83rem;color:var(--text2);padding:6px 0;transition:color .3s,transform .35s var(--e2)}
+.ft-links a:hover{color:var(--accent);transform:translateX(5px)}
+.ft-con p{font-size:.83rem;color:var(--text2);margin-bottom:11px;display:flex;align-items:center;gap:10px}
+.ft-con svg{width:14px;height:14px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.ft-hrs p{font-size:.83rem;color:var(--text2);margin-bottom:7px}
+.ft-soc-grid{display:flex;gap:12px;margin-top:22px}
+.ft-soc-btn{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--accent15);transition:border-color .45s,background .45s,transform .45s var(--e2),box-shadow .5s}
+.ft-soc-btn:hover{border-color:var(--accent);background:var(--accent8);transform:translateY(-4px);box-shadow:0 8px 24px rgba(212,175,55,.2)}
+.ft-soc-btn svg{width:16px;height:16px;stroke:var(--text2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .35s,transform .45s var(--e2)}
+.ft-soc-btn:hover svg{stroke:var(--accent);transform:scale(1.1)}
+.ft-bot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;max-width:1200px;margin:56px auto 0;padding:30px 0;border-top:1px solid rgba(255,255,255,.05)}
+.ft-copy{font-size:.74rem;color:var(--text3)}
+@media(max-width:768px){.ft-grid{grid-template-columns:1fr 1fr;gap:38px}}
+@media(max-width:480px){.ft-grid{grid-template-columns:1fr}}
+
+/* ===== BACK TO TOP ===== */
+.btt{position:fixed;bottom:36px;right:36px;z-index:900;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--accent);color:var(--bg);box-shadow:0 6px 24px rgba(212,175,55,.3);opacity:0;visibility:hidden;transform:translateY(16px) scale(.85);transition:opacity .5s var(--e2),visibility .5s,transform .5s var(--e2),background .3s,box-shadow .4s}
+.btt.visible{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+.btt:hover{background:var(--accent-h);transform:translateY(-5px) scale(1.05);box-shadow:0 12px 34px rgba(212,175,55,.42)}
+.btt:active{transform:translateY(-2px) scale(.98)}
+.btt svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .4s var(--e2)}
+.btt:hover svg{transform:translateY(-2px)}
+@media(max-width:768px){.btt{bottom:24px;right:24px}}
+
+/* ===== SCROLL REVEAL SYSTEM ===== */
+[data-a]{opacity:0;transition-property:opacity,transform;transition-timing-function:var(--e2);will-change:opacity,transform}
+[data-a="up"]{transform:translateY(48px);transition-duration:.85s}
+[data-a="down"]{transform:translateY(-48px);transition-duration:.85s}
+[data-a="left"]{transform:translateX(-60px);transition-duration:.95s}
+[data-a="right"]{transform:translateX(60px);transition-duration:.95s}
+[data-a="scale"]{transform:scale(.9);transition-duration:.75s}
+[data-a="fade"]{transition-duration:.85s}
+[data-a].vis{opacity:1;transform:none}
+
+/* STAGGER CHILDREN */
+[data-stg].vis>*{opacity:1;transform:none}
+[data-stg]>*{opacity:0;transform:translateY(24px);transition:opacity .65s var(--e2),transform .65s var(--e2)}
+[data-stg].vis>*:nth-child(1){transition-delay:.06s}
+[data-stg].vis>*:nth-child(2){transition-delay:.12s}
+[data-stg].vis>*:nth-child(3){transition-delay:.18s}
+[data-stg].vis>*:nth-child(4){transition-delay:.24s}
+[data-stg].vis>*:nth-child(5){transition-delay:.30s}
+[data-stg].vis>*:nth-child(6){transition-delay:.36s}
+
+::selection{background:var(--accent);color:var(--bg)}
+::-webkit-scrollbar{width:7px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--accent-dim);border-radius:4px}
+::-webkit-scrollbar-thumb:hover{background:var(--accent)}
+
+/* MOTION SAFETY */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .hero-bg{animation:none!important}
+  [data-a],[data-stg]>*,.fgi{opacity:1!important;transform:none!important}
+  .loader{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" aria-hidden="true"><div class="loader-logo">Farmhouse Kitchen</div><div class="loader-bar"></div></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo">Farmhouse <span>Kitchen</span></a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="#reserve" class="nav-cta">Reserve Table</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile navigation">
+  <a href="#about" class="mob-link">About</a>
+  <a href="#menu" class="mob-link">Menu</a>
+  <a href="#gallery" class="mob-link">Gallery</a>
+  <a href="#reviews" class="mob-link">Reviews</a>
+  <a href="#contact" class="mob-link">Contact</a>
+  <a href="#reserve" class="btn-p mob-link" style="margin-top:12px;font-size:.9rem">Reserve Table</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-c">
+    <div class="hero-badge">Est. in Nagpur</div>
+    <h1>Where Nature Meets<br><em>Great Food</em></h1>
+    <p class="hero-sub">Experience authentic dining in a peaceful open-air setting surrounded by nature. Fresh ingredients, warm hospitality, unforgettable flavours.</p>
+    <div class="hero-btns">
+      <a href="#reserve" class="btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Reserve a Table</a>
+      <a href="#menu" class="btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg>View Menu</a>
+    </div>
+    <div class="hero-trust">
+      <span class="trust-b"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75"/></svg>Pure Vegetarian</span>
+      <span class="trust-b"><svg viewBox="0 0 24 24"><path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M7 16v6"/><path d="M13 19v3"/><path d="M18 10v.2A3 3 0 0 1 16.9 16H13a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M15 16v6"/></svg>Open-Air Dining</span>
+      <span class="trust-b"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Family Friendly</span>
+    </div>
+  </div>
+  <div class="scroll-ind" aria-hidden="true"><span>Scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="mx">
+    <div class="about-grid">
+      <div class="about-img" data-a="left">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Farmhouse Kitchen dining experience" loading="lazy" decoding="async">
+        <div class="about-dec"></div>
+      </div>
+      <div class="about-t" data-a="right" data-d="2">
+        <span class="ey">Our Story</span>
+        <h2 class="st">About <em>Farmhouse Kitchen</em></h2>
+        <p>Farmhouse Kitchen is a vegetarian dining destination in Nagpur where the charm of an open-air farmhouse meets thoughtfully crafted cuisine. Every dish is prepared with fresh, locally sourced ingredients, and every visit is designed to feel like a retreat from the everyday.</p>
+        <p>Our philosophy is simple: honest food, warm hospitality, and a space where families and friends come together to share something meaningful. The garden setting, natural light, and relaxed pace make every meal an experience.</p>
+        <div class="about-f" data-stg>
+          <div class="af"><svg viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg><div><h4>Fresh Ingredients</h4><p>Locally sourced, seasonal produce</p></div></div>
+          <div class="af"><svg viewBox="0 0 24 24"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></svg><div><h4>Open-Air Experience</h4><p>Dine surrounded by nature</p></div></div>
+          <div class="af"><svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><div><h4>Warm Hospitality</h4><p>Service that feels personal</p></div></div>
+          <div class="af"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><h4>Family Dining</h4><p>Comfortable space for everyone</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="sec sec--a" id="whyus">
+  <div class="mx">
+    <div class="sh" data-a="up">
+      <span class="ey">Why Farmhouse Kitchen</span>
+      <h2 class="st">An Experience, Not Just <em>a Meal</em></h2>
+      <div class="dv"><span>&#9670;</span></div>
+    </div>
+    <div class="why-grid" data-stg>
+      <div class="wc"><div class="wc-i"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75"/></svg></div><h3>Pure Vegetarian Cuisine</h3><p>Every dish on our menu is 100% vegetarian, crafted with care and authentic spices.</p></div>
+      <div class="wc"><div class="wc-i"><svg viewBox="0 0 24 24"><path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M7 16v6"/><path d="M13 19v3"/><path d="M18 10v.2A3 3 0 0 1 16.9 16H13a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M15 16v6"/></svg></div><h3>Peaceful Garden Ambience</h3><p>Dine under open skies in our lush garden setting, away from the city's rush.</p></div>
+      <div class="wc"><div class="wc-i"><svg viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div><h3>Freshly Prepared Meals</h3><p>Nothing pre-made. Every order is cooked fresh in our kitchen with quality ingredients.</p></div>
+      <div class="wc"><div class="wc-i"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Family Friendly</h3><p>Spacious seating, a kid-friendly menu, and an atmosphere that welcomes every generation.</p></div>
+      <div class="wc"><div class="wc-i"><svg viewBox="0 0 24 24"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/></svg></div><h3>Perfect for Celebrations</h3><p>Birthdays, anniversaries, gatherings: we set the stage for your special moments.</p></div>
+      <div class="wc"><div class="wc-i"><svg viewBox="0 0 24 24"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></div><h3>Excellent Hospitality</h3><p>Our team is trained to make you feel at home from the moment you arrive.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="sec" id="menu">
+  <div class="mx">
+    <div class="sh" data-a="scale">
+      <span class="ey">Signature Menu</span>
+      <h2 class="st">Crafted with Care, <em>Served with Love</em></h2>
+      <div class="dv"><span>&#9670;</span></div>
+    </div>
+    <div class="menu-tabs" id="menuTabs" role="tablist" data-a="fade"></div>
+    <div class="menu-grid" id="menuGrid"></div>
+    <div class="menu-cta" data-a="up"><a href="#reserve" class="btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Reserve a Table to Dine In</a></div>
+    <p class="menu-note">Prices are indicative and subject to change. Please confirm with the restaurant.</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec sec--a" id="gallery">
+  <div class="mx">
+    <div class="sh" data-a="up">
+      <span class="ey">Gallery</span>
+      <h2 class="st">A Glimpse of the <em>Experience</em></h2>
+      <div class="dv"><span>&#9670;</span></div>
+    </div>
+    <div class="gal" id="galGrid"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" id="reviews">
+  <div class="mx">
+    <div class="sh" data-a="up">
+      <span class="ey">Guest Experiences</span>
+      <h2 class="st">What Our <em>Guests Say</em></h2>
+      <div class="dv"><span>&#9670;</span></div>
+    </div>
+    <div class="rv-w" data-a="fade">
+      <div class="rv-t" id="rvTrack"></div>
+    </div>
+    <div class="rv-dots" id="rvDots"></div>
+    <p class="rv-note">*Reviews shown are placeholders for demonstration. Replace with verified guest testimonials.*</p>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="sec res-sec" id="reserve">
+  <div class="res-bg"></div>
+  <div class="res-in" data-a="up">
+    <span class="ey">Reservations</span>
+    <h2 class="st" style="color:var(--white)">Reserve Your <em>Table</em></h2>
+    <p class="ss" style="margin:0 auto">Secure your spot for an unforgettable dining experience.</p>
+    <div class="res-form" id="resFormWrap">
+      <form id="resForm" novalidate>
+        <div class="fg">
+          <div class="fgi"><label class="fgl" for="rN">Name</label><input class="fin" type="text" id="rN" placeholder="Your full name" required autocomplete="name"><span class="field-msg" data-for="rN"></span></div>
+          <div class="fgi"><label class="fgl" for="rP">Phone</label><input class="fin" type="tel" id="rP" placeholder="+91 XXXXX XXXXX" required autocomplete="tel"><span class="field-msg" data-for="rP"></span></div>
+          <div class="fgi"><label class="fgl" for="rE">Email</label><input class="fin" type="email" id="rE" placeholder="your@email.com" autocomplete="email"><span class="field-msg" data-for="rE"></span></div>
+          <div class="fgi"><label class="fgl" for="rG">Guests</label><select class="fin" id="rG" required><option value="" disabled selected>Number of guests</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select><span class="field-msg" data-for="rG"></span></div>
+          <div class="fgi"><label class="fgl" for="rD">Date</label><input class="fin" type="date" id="rD" required><span class="field-msg" data-for="rD"></span></div>
+          <div class="fgi"><label class="fgl" for="rT">Time</label><select class="fin" id="rT" required><option value="" disabled selected>Preferred time</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option><option>9:30 PM</option></select><span class="field-msg" data-for="rT"></span></div>
+          <div class="fgi full"><label class="fgl" for="rR">Special Requests</label><textarea class="fin" id="rR" placeholder="Birthdays, dietary needs, seating preferences..." rows="3"></textarea></div>
+        </div>
+        <button type="submit" class="res-btn"><span class="btn-label">Reserve Table</span><span class="spin" aria-hidden="true"></span></button>
+      </form>
+      <div class="suc" id="sucMsg" role="status" aria-live="polite">
+        <div class="suc-chk"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <h3>Reservation Received</h3>
+        <p>Thank you! We will confirm your booking shortly via phone or email.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="sec sec--a" id="contact">
+  <div class="mx">
+    <div class="sh" data-a="up">
+      <span class="ey">Find Us</span>
+      <h2 class="st">Location & <em>Contact</em></h2>
+      <div class="dv"><span>&#9670;</span></div>
+    </div>
+    <div class="loc-grid">
+      <div class="map-w" data-a="scale" data-d="1">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238132.6!2d78.87!3d21.15!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c0a5a31faf13%3A0x19b37d06d0bb3e2b!2sNagpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1" allowfullscreen loading="lazy" title="Farmhouse Kitchen location on Google Maps"></iframe>
+      </div>
+      <div data-a="right" data-d="2">
+        <div class="cb"><h3>Address</h3><div class="ci"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>[Exact address placeholder], Nagpur, Maharashtra, India</span></div></div>
+        <div class="cb"><h3>Get in Touch</h3><div class="ci"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+91 XXXXX XXXXX</span></div><div class="ci"><svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>hello@farmhousekitchen.in</span></div></div>
+        <div class="cb"><h3>Opening Hours</h3><div class="hl"><strong>Lunch:</strong> 12:00 PM to 3:00 PM<br><strong>Dinner:</strong> 7:00 PM to 11:00 PM<br><strong>Open:</strong> All days of the week</div></div>
+        <div class="cbtns">
+          <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener" class="cbtn cbtn--wa"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp Us</a>
+          <a href="https://maps.google.com" target="_blank" rel="noopener" class="cbtn cbtn--dir"><svg viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ft" role="contentinfo">
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <a href="#hero" class="nav-logo" style="font-size:1.4rem">Farmhouse <span>Kitchen</span></a>
+      <p>A vegetarian dining destination in Nagpur where nature, flavour, and hospitality come together.</p>
+      <div class="ft-soc-grid">
+        <a href="#" class="ft-soc-btn" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" class="ft-soc-btn" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://wa.me/91XXXXXXXXXX" class="ft-soc-btn" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+        <a href="https://maps.google.com" class="ft-soc-btn" aria-label="Google Maps" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <div class="ft-links"><a href="#about">About Us</a><br><a href="#menu">Our Menu</a><br><a href="#gallery">Gallery</a><br><a href="#reviews">Reviews</a><br><a href="#reserve">Reservations</a><br><a href="#contact">Contact</a></div>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <div class="ft-con">
+        <p><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Nagpur, Maharashtra</p>
+        <p><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 XXXXX XXXXX</p>
+        <p><svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>hello@farmhousekitchen.in</p>
+      </div>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <div class="ft-hrs"><p>Lunch: 12 PM to 3 PM</p><p>Dinner: 7 PM to 11 PM</p><p>Open all days</p></div>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <span class="ft-copy">&copy; 2026 Farmhouse Kitchen, Nagpur. All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-label="Image viewer" aria-modal="true">
+  <button class="lb-x" id="lbX" aria-label="Close lightbox"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  <button class="lb-n lb-p" id="lbP" aria-label="Previous image"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+  <div class="lb-stage"><img src="" alt="Gallery image" id="lbImg"><span class="lb-cap" id="lbCap"></span></div>
+  <button class="lb-n lb-nx" id="lbN" aria-label="Next image"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+</div>
+
+<!-- BACK TO TOP -->
+<button class="btt" id="btt" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+<script>
+const menuData={
+  Starters:[
+    {n:'Paneer Tikka',d:'Marinated cottage cheese, grilled in tandoor with bell peppers',p:'₹320',img:'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=400&q=80'},
+    {n:'Hara Bhara Kebab',d:'Spinach, green pea, and potato patties with mint chutney',p:'₹250',img:'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80'},
+    {n:'Crispy Corn',d:'Golden fried corn kernels tossed with spices and curry leaves',p:'₹220',img:'https://images.unsplash.com/photo-1551326844-4df70f78d0e9?auto=format&fit=crop&w=400&q=80'},
+    {n:'Mushroom Galouti',d:'Melt-in-mouth mushroom kebabs with saffron and cardamom',p:'₹280',img:'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80'}
+  ],
+  Soups:[
+    {n:'Tomato Shorba',d:'Classic spiced Indian tomato soup with fresh herbs',p:'₹180',img:'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=400&q=80'},
+    {n:'Sweet Corn Soup',d:'Creamy sweet corn with a touch of pepper',p:'₹160',img:'https://images.unsplash.com/photo-1603105037880-880cd4f8395c?auto=format&fit=crop&w=400&q=80'},
+    {n:'Manchow Soup',d:'Indo-Chinese favourite with crispy fried noodles',p:'₹190',img:'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=400&q=80'}
+  ],
+  'Main Course':[
+    {n:'Paneer Butter Masala',d:'Cottage cheese in a rich, creamy tomato gravy',p:'₹350',img:'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=400&q=80'},
+    {n:'Dal Makhani',d:'Slow-cooked black lentils, finished with cream and butter',p:'₹280',img:'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=400&q=80'},
+    {n:'Palak Paneer',d:'Cottage cheese cubes in a velvety spinach sauce',p:'₹320',img:'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=400&q=80'},
+    {n:'Malai Kofta',d:'Stuffed paneer and potato dumplings in cashew cream',p:'₹340',img:'https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=400&q=80'}
+  ],
+  Chinese:[
+    {n:'Veg Manchurian',d:'Crispy vegetable balls in tangy, spicy gravy',p:'₹260',img:'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=400&q=80'},
+    {n:'Chilli Paneer',d:'Tossed with peppers, onions, and soy in a hot wok',p:'₹280',img:'https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=400&q=80'},
+    {n:'Hakka Noodles',d:'Stir-fried noodles with julienned vegetables',p:'₹240',img:'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80'}
+  ],
+  'Rice & Breads':[
+    {n:'Veg Biryani',d:'Fragrant basmati layered with seasonal vegetables and saffron',p:'₹300',img:'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=400&q=80'},
+    {n:'Jeera Rice',d:'Cumin-tempered long-grain basmati',p:'₹180',img:'https://images.unsplash.com/photo-1596560548464-f010549b84d7?auto=format&fit=crop&w=400&q=80'},
+    {n:'Butter Naan',d:'Soft tandoor-baked leavened bread, brushed with butter',p:'₹60',img:'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'},
+    {n:'Garlic Naan',d:'Naan topped with roasted garlic and coriander',p:'₹70',img:'https://images.unsplash.com/photo-1600628421066-89e7e9a1c9e1?auto=format&fit=crop&w=400&q=80'}
+  ],
+  Desserts:[
+    {n:'Gulab Jamun',d:'Golden milk-solid dumplings soaked in rose-cardamom syrup',p:'₹180',img:'https://images.unsplash.com/photo-1666190410099-17686acf9e3a?auto=format&fit=crop&w=400&q=80'},
+    {n:'Rasmalai',d:'Soft paneer discs in chilled, saffron-infused sweet milk',p:'₹200',img:'https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=400&q=80'},
+    {n:'Brownie Sundae',d:'Warm chocolate brownie with vanilla ice cream and fudge',p:'₹250',img:'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80'}
+  ],
+  Beverages:[
+    {n:'Fresh Lime Soda',d:'Sweet or salted, with a hint of mint',p:'₹100',img:'https://images.unsplash.com/photo-1513558161293-cdaf765ed514?auto=format&fit=crop&w=400&q=80'},
+    {n:'Mango Lassi',d:'Thick, creamy yogurt blended with Alphonso mango',p:'₹140',img:'https://images.unsplash.com/photo-1527661591475-527312dd65f5?auto=format&fit=crop&w=400&q=80'},
+    {n:'Masala Chai',d:'Traditional Indian spiced tea with ginger and cardamom',p:'₹60',img:'https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=400&q=80'},
+    {n:'Cold Coffee',d:'Creamy iced coffee topped with whipped cream',p:'₹160',img:'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=400&q=80'}
+  ]
+};
+
+const galData=[
+  {src:'https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=700&q=80',l:'Garden Exterior',h:320},
+  {src:'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80',l:'Restaurant Interior',h:240},
+  {src:'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=700&q=80',l:'Signature Dishes',h:280},
+  {src:'https://images.unsplash.com/photo-1600891964599-f94d51f7ccdc?auto=format&fit=crop&w=700&q=80',l:'Garden Dining',h:340},
+  {src:'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80',l:'Fine Dining Setup',h:260},
+  {src:'https://images.unsplash.com/photo-1560624052-449f5ddf0c31?auto=format&fit=crop&w=700&q=80',l:'Evening Ambience',h:300},
+  {src:'https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=700&q=80',l:'Food Close-up',h:220},
+  {src:'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=80',l:'Table Setting',h:290},
+  {src:'https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=700&q=80',l:'Celebrations',h:260}
+];
+
+const rvData=[
+  {nm:'Guest A',rl:'Placeholder Review',txt:'The garden setting is unlike anything in Nagpur. We celebrated our anniversary here and the experience was simply beautiful. The food was fresh and full of flavour.',s:5,img:'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80'},
+  {nm:'Guest B',rl:'Placeholder Review',txt:'We brought the entire family for a Sunday lunch. The kids loved the open space, and every dish we ordered was excellent. The paneer tikka was the highlight.',s:5,img:'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80'},
+  {nm:'Guest C',rl:'Placeholder Review',txt:'This is now our go-to for any celebration. The hospitality is warm, the ambience is calming, and the vegetarian menu has something for everyone.',s:5,img:'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=100&q=80'},
+  {nm:'Guest D',rl:'Placeholder Review',txt:'A rare find. The evening ambience with lights in the garden was magical. Food quality is consistent and the staff goes out of their way to make you comfortable.',s:4,img:'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80'}
+];
+
+const starFill='<svg viewBox="0 0 24 24" width="18" height="18"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
+const starNone='<svg viewBox="0 0 24 24" width="18" height="18" class="empty"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
+
+function renderMenu(cat){
+  const g=document.getElementById('menuGrid');
+  const c=cat||Object.keys(menuData)[0];
+  g.innerHTML=menuData[c].map((it,i)=>`<div class="mc" style="animation-delay:${i*90}ms"><div class="mc-img"><img src="${it.img}" alt="${it.n}" loading="lazy" decoding="async"></div><div class="mc-b"><div class="mc-top"><h3>${it.n}</h3><span class="mc-pr">${it.p}</span></div><p>${it.d}</p></div></div>`).join('');
+}
+
+(function(){
+  const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Menu
+  const tabs=document.getElementById('menuTabs');
+  tabs.innerHTML=Object.keys(menuData).map((c,i)=>`<button class="mt${i===0?' active':''}" data-c="${c}" role="tab" aria-selected="${i===0}">${c}</button>`).join('');
+  renderMenu();
+  tabs.addEventListener('click',e=>{if(!e.target.classList.contains('mt'))return;tabs.querySelectorAll('.mt').forEach(t=>{t.classList.remove('active');t.setAttribute('aria-selected','false')});e.target.classList.add('active');e.target.setAttribute('aria-selected','true');renderMenu(e.target.dataset.c);});
+
+  // Gallery + progressive image fade-in
+  const gg=document.getElementById('galGrid');
+  gg.innerHTML=galData.map((it,i)=>`<div class="gi" data-i="${i}" style="height:${it.h}px"><img src="${it.src}" alt="${it.l}" loading="lazy" decoding="async" style="height:100%;object-fit:cover"><span class="gi-l">${it.l}</span></div>`).join('');
+  gg.querySelectorAll('img').forEach(img=>{const done=()=>img.classList.add('loaded');if(img.complete)done();else img.addEventListener('load',done,{once:true});img.addEventListener('error',done,{once:true});});
+
+  // Lightbox
+  let li=0;const lb=document.getElementById('lb'),lbi=document.getElementById('lbImg'),lbc=document.getElementById('lbCap');
+  const showImg=()=>{lbi.classList.add('swapping');setTimeout(()=>{lbi.src=galData[li].src;lbi.alt=galData[li].l;lbc.textContent=galData[li].l;lbi.classList.remove('swapping');},reduceMotion?0:180);};
+  const openLb=i=>{li=i;lbi.src=galData[li].src;lbi.alt=galData[li].l;lbc.textContent=galData[li].l;lb.classList.add('active');document.body.style.overflow='hidden';};
+  gg.addEventListener('click',e=>{const it=e.target.closest('.gi');if(!it)return;openLb(+it.dataset.i);});
+  const clb=()=>{lb.classList.remove('active');document.body.style.overflow='';};
+  const prev=()=>{li=(li-1+galData.length)%galData.length;showImg();};
+  const next=()=>{li=(li+1)%galData.length;showImg();};
+  document.getElementById('lbX').onclick=clb;
+  lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb-stage'))clb();});
+  document.getElementById('lbP').onclick=prev;
+  document.getElementById('lbN').onclick=next;
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('active'))return;if(e.key==='Escape')clb();if(e.key==='ArrowLeft')prev();if(e.key==='ArrowRight')next();});
+  // Swipe support (mobile)
+  let tx=0,ty=0;
+  lb.addEventListener('touchstart',e=>{tx=e.changedTouches[0].clientX;ty=e.changedTouches[0].clientY;},{passive:true});
+  lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){dx<0?next():prev();}else if(dy>90&&Math.abs(dy)>Math.abs(dx)){clb();}},{passive:true});
+
+  // Reviews
+  const rt=document.getElementById('rvTrack'),rd=document.getElementById('rvDots');
+  rt.innerHTML=rvData.map(r=>{const s=Array.from({length:5},(_,i)=>i<r.s?starFill:starNone).join('');return`<div class="rv-s"><div class="rv-stars">${s}</div><div class="rv-q">&ldquo;</div><p class="rv-txt">${r.txt}</p><div class="rv-a"><img class="rv-av" src="${r.img}" alt="${r.nm}" loading="lazy" decoding="async"><span class="rv-nm">${r.nm}</span><span class="rv-rl">${r.rl}</span></div></div>`;}).join('');
+  rd.innerHTML=rvData.map((_,i)=>`<button class="rv-dot${i===0?' active':''}" data-s="${i}" aria-label="Go to review ${i+1}"></button>`).join('');
+  let cs=0,rvTimer;
+  const goS=n=>{cs=n;rt.style.transform=`translateX(-${n*100}%)`;rd.querySelectorAll('.rv-dot').forEach((d,i)=>d.classList.toggle('active',i===n));};
+  const startRv=()=>{if(reduceMotion)return;clearInterval(rvTimer);rvTimer=setInterval(()=>goS((cs+1)%rvData.length),5500);};
+  rd.addEventListener('click',e=>{if(e.target.classList.contains('rv-dot')){goS(+e.target.dataset.s);startRv();}});
+  const rvW=rt.parentElement;
+  rvW.addEventListener('mouseenter',()=>clearInterval(rvTimer));
+  rvW.addEventListener('mouseleave',startRv);
+  startRv();
+
+  // Nav + back to top
+  const nav=document.getElementById('nav'),btt=document.getElementById('btt');
+  let ticking=false;
+  window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(()=>{nav.classList.toggle('scrolled',scrollY>60);btt.classList.toggle('visible',scrollY>600);ticking=false;});ticking=true;}},{passive:true});
+
+  // Parallax hero
+  const heroBg=document.getElementById('heroBg');
+  if(!reduceMotion){
+    let pTick=false;
+    window.addEventListener('scroll',()=>{if(!pTick){requestAnimationFrame(()=>{if(scrollY<window.innerHeight){heroBg.style.transform=`translateY(${scrollY*.35}px) scale(${1+scrollY*.00005})`;}pTick=false;});pTick=true;}},{passive:true});
+  }
+
+  // Mobile nav
+  const tog=document.getElementById('navToggle'),mn=document.getElementById('mobileNav');
+  tog.onclick=()=>{const open=!mn.classList.contains('open');tog.classList.toggle('open');mn.classList.toggle('open');tog.setAttribute('aria-expanded',open);document.body.style.overflow=open?'hidden':'';};
+  document.querySelectorAll('.mob-link').forEach(a=>a.addEventListener('click',()=>{tog.classList.remove('open');mn.classList.remove('open');tog.setAttribute('aria-expanded','false');document.body.style.overflow='';}));
+
+  // Scroll reveal
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');if(e.target.id==='resFormWrap')e.target.classList.add('reveal');obs.unobserve(e.target);}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('[data-a],[data-stg]').forEach(el=>obs.observe(el));
+  // Reservation form field stagger reveal
+  const formWrap=document.getElementById('resFormWrap');
+  const fObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('reveal');fObs.unobserve(e.target);}}),{threshold:.15});
+  fObs.observe(formWrap);
+
+  // Form validation + loading + success
+  const form=document.getElementById('resForm');
+  const msgs={rN:'Please enter your name',rP:'Please enter a valid phone number',rE:'Please enter a valid email',rG:'Select number of guests',rD:'Choose a date',rT:'Choose a time'};
+  const setErr=(el,on)=>{el.classList.toggle('err',on);const m=form.querySelector(`.field-msg[data-for="${el.id}"]`);if(m){m.textContent=on?(msgs[el.id]||'Required'):'';m.classList.toggle('show',on);}};
+  ['rN','rP','rE','rG','rD','rT'].forEach(id=>{const el=document.getElementById(id);el.addEventListener('input',()=>{if(el.classList.contains('err')&&el.checkValidity())setErr(el,false);});el.addEventListener('blur',()=>{if(el.value&&!el.checkValidity())setErr(el,true);});});
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    let firstBad=null;
+    ['rN','rP','rE','rG','rD','rT'].forEach(id=>{const el=document.getElementById(id);const bad=!el.checkValidity();setErr(el,bad);if(bad&&!firstBad)firstBad=el;});
+    if(firstBad){firstBad.focus();return;}
+    const btn=form.querySelector('.res-btn');
+    btn.classList.add('loading');
+    setTimeout(()=>{
+      btn.classList.remove('loading');
+      form.style.display='none';
+      document.getElementById('sucMsg').classList.add('show');
+    },reduceMotion?0:1200);
+  });
+
+  // Back to top
+  btt.onclick=()=>scrollTo({top:0,behavior:reduceMotion?'auto':'smooth'});
+
+  // Min date
+  const di=document.getElementById('rD');
+  if(di)di.min=new Date().toISOString().split('T')[0];
+})();
+</script>
+</body>
+</html>
